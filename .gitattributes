@@ -1,0 +1,5 @@
+# Keep frozen source and checkpoint hashes stable across platforms.
+*.py -text
+*.pt -text
+*.npz -text
+results/** -text

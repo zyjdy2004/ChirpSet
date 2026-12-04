@@ -1,0 +1,117 @@
+{
+  "model": "ChirpSet",
+  "decision": "transition",
+  "solver": "LayoutRankQR",
+  "inference_module": "rerun.k2_initial_jump_20261202.set_transition_readout",
+  "input": "CUDA complex128 tensor of shape (batch, 128)",
+  "presence_logit_cutoff": -0.42551755905151367,
+  "max_order": 10,
+  "max_candidates": 25,
+  "strict_weight": 0.45,
+  "size_penalty": 0.7797064578041168,
+  "ls_cutoff": 1.1253383550741232,
+  "weights": {
+    "residual_proposer": {
+      "path": "TSP_review/k2_initial_jump_20261202/residual_aperture_network_gpu_v1/network.pt",
+      "sha256": "c464cb323969fcae3bfb3af031e625665c23573a3f7974febe8c607a6027cb8d"
+    },
+    "path_reader": {
+      "path": "TSP_review/k2_initial_jump_20261202/residual_path_readout_gpu_v1/head.pt",
+      "sha256": "adfbb093118239bf8cdcaad72441e6972823936c4adc0b1b1bb260ba1249a8da"
+    },
+    "subset_reference": {
+      "path": "TSP_review/k2_initial_jump_20261202/path_subset_shrinkage_gpu_v1/head.pt",
+      "sha256": "8f1c7fdf6560b32778a1c05228beae6ab7e0ebc44212f2377921f32d46bfe8b6"
+    },
+    "predictive_reader": {
+      "path": "TSP_review/k2_initial_jump_20261202/set_predictive_readout_gpu_v1/head.pt",
+      "sha256": "83b93c0b5dd52c48803303c8dc0e37dff83c3dae74508bfb19b1e812ac1eff81"
+    },
+    "transition_reader": {
+      "path": "TSP_review/k2_initial_jump_20261202/set_transition_readout_gpu_v1/head.pt",
+      "sha256": "8dc9f0329053412e16c2266d9c0ce6111f86210dece1f1f7926b858d793a2e5d"
+    }
+  },
+  "sources": {
+    "set_transition_readout.py": {
+      "path": "rerun/k2_initial_jump_20261202/set_transition_readout.py",
+      "sha256": "b2f7fbc4909da6a6549298b81dc0561513091390483c340001699b0b250f7a39"
+    },
+    "check_layout_rank_qr.py": {
+      "path": "rerun/k2_initial_jump_20261202/check_layout_rank_qr.py",
+      "sha256": "318e83c1d37b16cf26a7c5aa2ab5d88c24dc35b3dcf349243dcdd41c52b4af1d"
+    },
+    "residual_path_readout.py": {
+      "path": "rerun/k2_initial_jump_20261202/residual_path_readout.py",
+      "sha256": "23e553a3d3589eabe41ab0deb845912cd12205225c16095d36cc21240b3dedec"
+    },
+    "residual_aperture_network.py": {
+      "path": "rerun/k2_initial_jump_20261202/residual_aperture_network.py",
+      "sha256": "66633ba73aa3a0a9ae2c9be772ca4f569aac049ad3519a41230a8d00218b1f21"
+    },
+    "path_subset_shrinkage.py": {
+      "path": "rerun/k2_initial_jump_20261202/path_subset_shrinkage.py",
+      "sha256": "af993a246f93a8d5f56e042bec0aeac974a25a8e79466bf71b8c0b96342629b6"
+    },
+    "set_predictive_readout.py": {
+      "path": "rerun/k2_initial_jump_20261202/set_predictive_readout.py",
+      "sha256": "8afb4f948d1d6351849c88ccd3fa9a7dc9e15e2d8d7a28e0202ee27fa3db8bbd"
+    },
+    "diagnose_tied_pair_refinement.py": {
+      "path": "rerun/k2_initial_jump_20261202/diagnose_tied_pair_refinement.py",
+      "sha256": "2a82c6e6046a5b44e279495f495cd7777243c849c7b8d98edc629da07d3339ab"
+    },
+    "cached_detection_ls.py": {
+      "path": "rerun/k2_initial_jump_20261202/cached_detection_ls.py",
+      "sha256": "1efe2705756889985906f304b9dd2e40052931e9e59fe99c2ed73c13ac7e51e1"
+    },
+    "cached_pair_qr.py": {
+      "path": "rerun/k2_initial_jump_20261202/cached_pair_qr.py",
+      "sha256": "a75c11adfbdbe9c2bea4ba7dca9acbd4478888963301800c9bf65ea972b89d07"
+    },
+    "pair_qr_solver.py": {
+      "path": "rerun/k2_initial_jump_20261202/pair_qr_solver.py",
+      "sha256": "16bc759d0a0c82c55529c699b24388a70d4d5534d4749169d848d1006e7c08b6"
+    },
+    "path_ls_arbitration.py": {
+      "path": "rerun/k2_initial_jump_20261202/path_ls_arbitration.py",
+      "sha256": "71d979704940679d2f01cd803e55aa3a7d83f2cef696b94e02eb8308f6ae13d5"
+    },
+    "residual_candidate_readout.py": {
+      "path": "rerun/k2_initial_jump_20261202/residual_candidate_readout.py",
+      "sha256": "9b98ff44d1c0fda90a84b846bbe5e479d5aa5d6849b4c16fffea85b18aaadbbc"
+    },
+    "axis_consistency_readout.py": {
+      "path": "rerun/k2_initial_jump_20261202/axis_consistency_readout.py",
+      "sha256": "df44d21c74990be3d7eb201a02392bc6eda6036974b239584e02c76871310adc"
+    }
+  },
+  "evidence": [
+    {
+      "path": "TSP_review/k2_initial_jump_20261202/set_emission_constraint_gpu_v1/test/anchor_cohort_pool.json",
+      "sha256": "d4a9a07fa559cd98c31126fe1730b3d9372a3b6b556b98638e8cc4856aa38fc7"
+    },
+    {
+      "path": "TSP_review/k2_initial_jump_20261202/set_transition_readout_gpu_v1/equally_optimized_ls_timing.json",
+      "sha256": "01c63169162fa75462b01898bc36562dd6c216c2df5f4b0695fb5b53ebbc0b3f"
+    },
+    {
+      "path": "TSP_review/k2_initial_jump_20261202/set_transition_confirmation_gpu_v1/layout_qr_qualification.json",
+      "sha256": "88820635f5c6d492c4cd4fdad1b6f75d3e1aef8269130e9dcc4ccb5a8de860a9"
+    },
+    {
+      "path": "TSP_review/k2_initial_jump_20261202/set_transition_readout_gpu_v1/summary.json",
+      "sha256": "d2f5a0c41d88e1ccf3b7107066ceac36caef62e5e0a0f33ea0107a9bf63fd1b9"
+    },
+    {
+      "path": "TSP_review/k2_initial_jump_20261202/set_transition_readout_gpu_v1/training.json",
+      "sha256": "a1ac94a053512e9d262ddb73044b5c61bf6cb39175f0f093c0c930b596a912b7"
+    },
+    {
+      "path": "TSP_review/k2_initial_jump_20261202/residual_path_readout_gpu_v1/summary.json",
+      "sha256": "5577b9d7faa06be0a4faa725dbe352aa88eee34ea95f9215d23f1d9ccc09cc82"
+    }
+  ],
+  "axis_consistency": true,
+  "parent_model_sha256": "6e5d9050afb7aa33747edb1144b6e60efba271fb85995b9202afca8ce06cf1f0"
+}
