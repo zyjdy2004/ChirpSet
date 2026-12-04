@@ -40,3 +40,7 @@ python benchmarks/evaluate.py --mixed-predictions work/mixed.npz
 ~~~
 
 See [benchmark details](docs/benchmarks.md) for the matching rule, fixture scope, and model identity.
+
+## Supplemental checks
+
+The [benchmark guide](docs/benchmarks.md#supplemental-checks) gives commands for matching-tolerance sensitivity, fixed-parameter bias and variance, accelerator memory, and RadarML pulse preparation.

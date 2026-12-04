@@ -1,0 +1,34 @@
+{
+  "url": "https://ndownloader.figshare.com/files/60005198",
+  "archive_bytes": 84404692629,
+  "members": [
+    {
+      "member": "10us_fmcw_10Mhz_235Mhz-245Mhz.npy",
+      "bytes": 201600128,
+      "crc32": "839f13eb",
+      "sha256": "852ae88b957709f485ac35f2278534b7629db4c8cd27f3a8b85a56c4b6fe68aa",
+      "stored_sha256": "5c976b263de3c7ebf0fd1e07f64d456c08131a14476f860607e12441403761bb"
+    },
+    {
+      "member": "10us_fmcw_10Mhz_245Mhz-235Mhz.npy",
+      "bytes": 201600128,
+      "crc32": "67fe50a5",
+      "sha256": "ad42b70450bb45084ae9f38cb26e4f6b00775e0665dd75bc3bf24671ef48e483",
+      "stored_sha256": "1d34594f1270f217098d71f3e74f63361691e47ba649d773221f0cac0014303f"
+    },
+    {
+      "member": "10us_fmcw_20Mhz_230Mhz-250Mhz.npy",
+      "bytes": 201600128,
+      "crc32": "5e8f57a4",
+      "sha256": "749cd583e94a9fc18a2c7dda7e940f9cec6155d6deb824acf5e0f37736460af7",
+      "stored_sha256": "af771feb8f9e9faa7192c711dcffb3208659376dc220b7819939a1bb0da800d9"
+    },
+    {
+      "member": "10us_fmcw_20Mhz_250Mhz-230Mhz.npy",
+      "bytes": 201600128,
+      "crc32": "4f39911a",
+      "sha256": "375763b610557fa1d5c1b82c4626939b12b374dc8770440bf3b2525421fc822d",
+      "stored_sha256": "45247a16f4774289d7a08bae98058b0bc301f10454e368272e9e26e3908c94e5"
+    }
+  ]
+}

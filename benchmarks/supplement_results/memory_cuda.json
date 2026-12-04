@@ -1,0 +1,10 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "torch": "2.9.1+cu128",
+  "model_sha256": "a328d0cffd6db4ebce608f89f3aacb179541e7a608089f6c4ef9f82a20f3ca05",
+  "records": 48,
+  "batch_size": 1,
+  "peak_allocated_bytes": 124151808,
+  "peak_reserved_bytes": 822083584,
+  "matching_archived_counts": 48
+}

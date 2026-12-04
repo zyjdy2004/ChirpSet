@@ -1,0 +1,163 @@
+{
+  "group": "k4_0db",
+  "row_zero_based": 64,
+  "selection": "0 dB; ChirpSet strictly matches all four estimates; LS returns three matched estimates; most reference crossings inside the central 80% of the aperture; archive order breaks ties",
+  "eligible_count": 3,
+  "crossing_times_us": [
+    -1.0117955561469718,
+    1.9511627352524519,
+    -0.4817153300379822,
+    -0.024142792347163957,
+    0.5784451221799971,
+    0.1265041862846263
+  ],
+  "central_crossings": 5,
+  "lineage": {
+    "pulse_id": 936,
+    "noise": [
+      0,
+      982
+    ],
+    "pair": [
+      1,
+      3
+    ],
+    "center": [
+      -12.342990706534497,
+      -5.867499147193879,
+      -6.099269953726653,
+      -7.718523538169869
+    ],
+    "gain": [
+      1.007833661860678,
+      0.7327219736027984,
+      0.848358408808365,
+      1.3647741381127056
+    ]
+  },
+  "input_sha256": "ea4be23bd7218c85ca05dcb1b673c87d9ad4aabb5296d5ffa373b7f732aa02db",
+  "labels_sha256": "1d2c3e08d2d5015d1940977be38f5c6325d79228e8bf1757c16d48e1c568c0cd",
+  "model_sha256": "a328d0cffd6db4ebce608f89f3aacb179541e7a608089f6c4ef9f82a20f3ca05",
+  "reference_MHz_and_MHz_per_us": [
+    [
+      -3.85718459579203,
+      -0.9999999999999998
+    ],
+    [
+      -1.8335934834980872,
+      0.9999999999999998
+    ],
+    [
+      -1.9060218605395791,
+      -1.9999999999999996
+    ],
+    [
+      -2.412038605678084,
+      1.9999999999999996
+    ]
+  ],
+  "methods": {
+    "FRFT-Net": {
+      "estimates_MHz_and_MHz_per_us": [
+        [
+          -2.355816226783969,
+          2.065004887585534
+        ],
+        [
+          -4.565004887585533,
+          0.3787878787878785
+        ],
+        [
+          -2.0430107526881724,
+          -1.9672531769305963
+        ]
+      ],
+      "tp_fp_fn": [
+        2,
+        1,
+        2
+      ],
+      "strict_recovery": false
+    },
+    "RFT": {
+      "estimates_MHz_and_MHz_per_us": [],
+      "tp_fp_fn": [
+        0,
+        0,
+        4
+      ],
+      "strict_recovery": false
+    },
+    "LVD": {
+      "estimates_MHz_and_MHz_per_us": [
+        [
+          -2.355816226783969,
+          2.065004887585534
+        ]
+      ],
+      "tp_fp_fn": [
+        1,
+        0,
+        3
+      ],
+      "strict_recovery": false
+    },
+    "FRFT": {
+      "estimates_MHz_and_MHz_per_us": [],
+      "tp_fp_fn": [
+        0,
+        0,
+        4
+      ],
+      "strict_recovery": false
+    },
+    "Iterative LS": {
+      "estimates_MHz_and_MHz_per_us": [
+        [
+          -2.412235323640868,
+          2.061441926832388
+        ],
+        [
+          -3.82607429677491,
+          -1.1058748089722987
+        ],
+        [
+          -1.8822886480330214,
+          -1.9568878487293175
+        ]
+      ],
+      "tp_fp_fn": [
+        3,
+        0,
+        1
+      ],
+      "strict_recovery": false
+    },
+    "ChirpSet": {
+      "estimates_MHz_and_MHz_per_us": [
+        [
+          -2.396097574452901,
+          2.078476312521316
+        ],
+        [
+          -3.865376675428891,
+          -1.0987308967559455
+        ],
+        [
+          -1.8934240651831422,
+          -2.054581748530997
+        ],
+        [
+          -1.7851404449913315,
+          1.0811166350912014
+        ]
+      ],
+      "tp_fp_fn": [
+        4,
+        0,
+        0
+      ],
+      "strict_recovery": true
+    }
+  }
+}
